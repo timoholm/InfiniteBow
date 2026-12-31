@@ -1,0 +1,26 @@
+name: InfiniteBow
+version: 1.0.0
+main: dev.timoholm.infinitebow.InfiniteBowPlugin
+api-version: '1.21'
+author: timoholm
+description: "Ein serverseitiges Plugin mit einem Bogen: unendliche Munition und maximaler Schaden."
+prefix: InfiniteBow
+commands:
+  infinitebow:
+    description: Gibt den Unendlichen Bogen oder laedt die Konfiguration neu.
+    usage: "/infinitebow [give|reload|info|selftest [scharf]] [Spieler]"
+    aliases: [ibow, unendbogen, unendlicherbogen]
+    permission: infinitebow.use
+permissions:
+  infinitebow.use:
+    description: Darf das Plugin und /infinitebow info verwenden.
+    default: true
+  infinitebow.give:
+    description: Darf den Unendlichen Bogen mit /infinitebow give erhalten.
+    default: op
+  infinitebow.reload:
+    description: Darf die Plugin-Konfiguration neu laden.
+    default: op
+  infinitebow.selftest:
+    description: Darf /infinitebow selftest ausfuehren (prueft die Installation mit Testtieren).
+    default: op
