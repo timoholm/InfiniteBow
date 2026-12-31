@@ -1,0 +1,37 @@
+# Schaden der Pfeile aus dem Unendlichen Bogen.
+# Maximalwert ist Float.MAX_VALUE: Minecraft rechnet Schaden als float.
+# Groessere Werte (z. B. 1.0E300) laufen zu Infinity und werden von der
+# Schadensberechnung komplett ignoriert - der Pfeil macht dann GARKEINEN Schaden.
+# Das Plugin begrenzt Werte deshalb automatisch auf Float.MAX_VALUE.
+damage: 3.4028234663852886E38
+
+# true: Pfeile duerfen auch Spieler verletzen.
+# false: Der Bogen wirkt nur gegen Mobs und andere Nicht-Spieler.
+pvp: true
+
+# true: Spieler im Creative-Modus werden nicht getroffen.
+# false: Auch Creative-Spieler werden von einem Treffer getoetet.
+ignore-creative: true
+
+# true: Der Bogen wirkt auch, wenn eine Kreatur (z. B. ein Skelett) ihn haelt.
+# false: Nur Spieler loesen den unendlichen Schaden aus.
+mob-damagers: true
+
+# true: Der Bogen verschlingt keine Pfeile - die Munition ist unendlich.
+# Die Pfeile bleiben im Inventar, der Bogen braucht keinen Kocher.
+infinite-ammo: true
+
+# true: Pfeile verschwinden nach dem Treffer sofort (kein Aufraeumen, kein Lag).
+# false: Pfeile bleiben wie normal liegen und koennen aufgesammelt werden.
+arrow-despawn: true
+
+# true: Jeden Schuss und jeden Treffer ins Server-Log schreiben (Fehlersuche).
+debug: false
+
+# Anzeigename des Bogens.
+display-name: "§6Unendlicher Bogen"
+
+# Beschreibung unter dem Namen.
+lore:
+  - "§7Unendliche Munition"
+  - "§8Ein Schuss genügt"
